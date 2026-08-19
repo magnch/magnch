@@ -21,6 +21,8 @@ Final-year master's student in Electronic Systems Design and Innovation at NTNU,
 
 - **Embedded Software Intern ([SonoFit](https://www.sonofit.no/)):** Working on embedded software development, modeling, simulation and testing of ultrasound sensors and peripheral electronics.
 
+- **[Chip-8 Emulator](https://github.com/magnch/chip-8-emulator)** - Developing a Chip-8 emulator in Rust.
+
 ## Notable Projects
 
 - **Ultrasound Wearable Sensor ([SonoFit](https://www.sonofit.no/))** - Developed a prototype for an ultrasound-based wearable sensor device for measuring anaerobic threshold.
