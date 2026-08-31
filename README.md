@@ -34,6 +34,8 @@ Final-year master's student in Electronic Systems Design and Innovation at NTNU,
 
 - **[Chip-8 Emulator](https://github.com/magnch/chip-8-emulator)** - Developed a Chip-8 emulator in Rust.
 
+- **[Ping Pong Game](https://github.com/magnch/TTK4155-byggern)** - Built a two-node embedded system for NTNU's TTK4155 course, featuring a joystick controller (AVR, CAN bus, SPI, external memory) that communicates with a motor/servo-driven game node (ARM Cortex-M3) to control a physical Pong-style paddle.
+
 ## Contact
 
 **LinkedIn:** [linkedin.com/in/magnusch/](https://www.linkedin.com/in/magnusch/)
